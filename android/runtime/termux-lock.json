@@ -47,7 +47,7 @@
   "libffi": {
     "Version": "3.8.3",
     "Filename": "pool/main/libf/libffi/libffi_3.8.3_aarch64.deb",
-    "SHA256": "b02d4d1ce52c70c621f2c550d4b9b465b5ab4b89a0f29719657ccef946de73b"
+        "SHA256": "b02d4d1ce52c70c621f2c550d4b79b465b5ab4b89a0f29719657ccef946de73b"
   },
   "termux-licenses": {
     "Version": "2.2",
